@@ -1,4 +1,5 @@
 # Basic implementation
+The example is available in the folder [Sample.MvvmCross](https://github.com/kvandake/friendly-locale/tree/master/Sample.MvvmCross).
 
 ### 1. Copy and paste the class [MvxYamlLocalization](https://github.com/kvandake/friendly-locale/blob/master/MvvmCross.Plugins/YamlLocalization/MvxYamlTextProvider.cs)
 
