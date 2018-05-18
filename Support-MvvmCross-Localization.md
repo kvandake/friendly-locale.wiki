@@ -1,9 +1,9 @@
 # Basic implementation
 The example is available in the folder [Sample.MvvmCross](https://github.com/kvandake/friendly-locale/tree/master/Sample.MvvmCross).
 
-### 1. Copy and paste the class [MvxYamlLocalization](https://github.com/kvandake/friendly-locale/blob/master/MvvmCross.Plugins/YamlLocalization/MvxYamlTextProvider.cs)
+### 1. Copy and paste the class [MvxYamlLocalization](https://github.com/kvandake/friendly-locale/blob/master/MvvmCross.Plugins/YamlLocalization/MvxYamlTextProvider.cs).
 
-### 2. Create an instance of the class **MvxYamlLocalization** in [App.cs](https://www.mvvmcross.com/documentation/getting-started/mvvmcross-overview#the-app-class) 
+### 2. Create an instance of the class **MvxYamlLocalization** in [App.cs](https://www.mvvmcross.com/documentation/getting-started/mvvmcross-overview#the-app-class).
 
 For example,
 ```cs
@@ -21,13 +21,13 @@ Mvx.RegisterSingleton<IMvxLocalizationProvider>(textProvider);
 * **Mvx.RegisterSingleton<IMvxTextProvider>(textProvider)** - See https://www.mvvmcross.com/documentation/plugins/resxlocalization#resxlocalization
 * **Mvx.RegisterSingleton<IMvxLocalizationProvider>(textProvider)** - Custom interface for change locale
 
-### 3. Set current locale in App or Setup classes
+### 3. Set current locale in App or Setup classes.
 ```cs
 var localizationProvider = Mvx.Resolve<IMvxLocalizationProvider>();
 localizationProvider.ChangeLocale(new CultureInfo("en-US")).Wait();
 ```
 
-### 4. Register [MvxLanguageConverter](https://www.mvvmcross.com/documentation/plugins/resxlocalization)
+### 4. Register [MvxLanguageConverter](https://www.mvvmcross.com/documentation/plugins/resxlocalization).
 Basic register [Setup.cs](https://www.mvvmcross.com/documentation/advanced/customizing-using-App-and-Setup#setupcs) in all(Droid/iOS/UWP) platform projects
 ```cs
 protected override void FillValueConverters(IMvxValueConverterRegistry registry)
@@ -48,7 +48,7 @@ public class BaseViewModel : MvxViewModel, IMvxLocalizedTextSourceOwner
     this.localizedTextSource ?? (this.localizedTextSource = new MvxLanguageBinder("", this.GetType().Name));
 }
 ```
-### 6. Change the Android setup implementation 
+### 6. Change the Android setup implementation.
 In the Setup.cs override method [InitializePrimary](https://github.com/kvandake/friendly-locale/blob/master/Sample.MvvmCross/Sample.MvvmCross/Sample.MvvmCross.Droid/Setup.cs#L40).
 ```cs
 public class Setup : MvxAppCompatSetup
@@ -83,7 +83,7 @@ set.Apply();
 ```
 # Change Locale On Fly
 
-### 8. Change the MvvmCross implementation
+### 8. Change the MvvmCross implementation.
 #### Android
 Change override method [InitializePrimary](https://github.com/kvandake/friendly-locale/blob/master/Sample.MvvmCross/Sample.MvvmCross/Sample.MvvmCross.Droid/Setup.cs#L40) in the Setup.cs.
 ```cs
@@ -125,7 +125,7 @@ For example,
 ```
 See the implementation in the [sample project](https://github.com/kvandake/friendly-locale/blob/master/Sample.MvvmCross/Sample.MvvmCross/Sample.MvvmCross.Core/Extensions/MvxFluentBindingDescriptionExtensions.cs).
 
-### 9. Change binding in iOS
+### 9. Change binding in iOS.
 Before
 ```cs
 var set = this.CreateBindingSet<FirstView, FirstViewModel>();
